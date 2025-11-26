@@ -1,0 +1,6 @@
+# Python Dependencies
+pandas
+numpy
+nltk
+
+# Install dependencies using requirements.txt
